@@ -11,14 +11,6 @@ then continuously tries to disprove its own backups by restoring them into a
 throwaway instance and querying the result. A backup is `UNVERIFIED` until that
 restore succeeds, and the word `OK` does not appear in the state machine.
 
-## Why this exists
-
-A hiring manager at a company that had just rejected me told me exactly what
-their platform team screens for: running databases on Linux including
-replication and upgrades, backup and disaster recovery with **restore testing**
-and point-in-time recovery, and infrastructure automation. He was right that I
-did not have it. This is that project.
-
 ## The failure it is built around
 
 While building this, the restore check caught a real instance of the exact
